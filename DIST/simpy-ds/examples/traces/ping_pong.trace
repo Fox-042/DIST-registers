@@ -1,0 +1,8 @@
+# p0 invokes PING. p1 responds with PONG.
+# Delays are measured from the end of the preceding local operation.
+
+[p0]
+1 PING "first ping"
+2 PING "second ping"
+
+[p1]
