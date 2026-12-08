@@ -1,0 +1,7 @@
+default 0.1
+
+# Hold the second write away from state readers (node 1 gets it now)
+0.2 0 2,3,4 10.0
+
+# Let reader 4 first collect replies from state replicas 2 and 3
+* 4 0,1 5.0
