@@ -1,8 +1,0 @@
-0.0 0 INVOKE write 10
-0.3 2 INVOKE read
-0.8 4 INVOKE read
-2.0 0 COMPLETE write 10
-2.0 0 INVOKE write 20
-2.3 2 COMPLETE read 10
-2.8 4 COMPLETE read 10
-4.0 0 COMPLETE write 20
